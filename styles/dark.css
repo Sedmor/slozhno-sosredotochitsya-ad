@@ -1,13 +1,14 @@
-/* Принудительное включение тёмной темы. */
 :root.theme-dark {
-  color-scheme: dark;
-  --page-background-color: #000028;
+  --background-color: #000028;
+  --background-image: url('../images/cover-image-dark.png');
   --text-color: #f1b2ce;
   --accent-color: #ff0070;
-  --title-color: #db00ff;
-  --title-shadow-color: #ff0070;
-  --title-decor-color: #000028;
-  --section-title-color: #ff0070;
-  --button-hover-color: rgb(255 0 112 / 0.4);
-  --background-image: url("../images/cover-image-dark.png");
+  --heading-color: #db00ff;
+  --title-color: #000028;
+  --title-decor-color: #ff0070;
+}
+
+.theme-dark .page {
+  background-color: var(--background-color);
+  background-image: var(--background-image);
 }

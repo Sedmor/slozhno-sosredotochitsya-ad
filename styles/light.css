@@ -1,36 +1,34 @@
-/* Принудительное включение светлой темы. */
 :root.theme-light {
-  color-scheme: light;
-  --page-background-color: #fff1f7;
+  --background-color: #fff1f7;
+  --background-image: url('../images/cover-image-light.png');
   --text-color: #353430;
-  --accent-color: #ff8dcb;
-  --title-color: #ffc2e6;
-  --title-shadow-color: #ff8dcb;
-  --title-decor-color: #353430;
-  --section-title-color: #353430;
-  --button-hover-color: rgb(53 52 48 / 0.4);
-  --background-image: url("../images/cover-image-light.png");
+  --accent-color: #353430;
+  --heading-color: #ffc2e6;
+  --title-color: #353430;
+  --title-decor-color: #ff8dcb;
 }
 
-.theme-light .header__rec {
+.theme-light .page {
+  background-color: var(--background-color);
+  background-image: var(--background-image);
+}
+
+.theme-light .header__record {
   display: none;
 }
 
 @media (prefers-color-scheme: light) {
-  :root:not(.theme-dark):not(.theme-light) {
-    color-scheme: light;
-    --page-background-color: #fff1f7;
+  :root {
+    --background-color: #fff1f7;
+    --background-image: url('../images/cover-image-light.png');
     --text-color: #353430;
-    --accent-color: #ff8dcb;
-    --title-color: #ffc2e6;
-    --title-shadow-color: #ff8dcb;
-    --title-decor-color: #353430;
-    --section-title-color: #353430;
-    --button-hover-color: rgb(53 52 48 / 0.4);
-    --background-image: url("../images/cover-image-light.png");
+    --accent-color: #353430;
+    --heading-color: #ffc2e6;
+    --title-color: #353430;
+    --title-decor-color: #ff8dcb;
   }
 
-  :root:not(.theme-dark):not(.theme-light) .header__rec {
+  :root:not(.theme-dark):not(.theme-light) .header__record {
     display: none;
   }
 }
