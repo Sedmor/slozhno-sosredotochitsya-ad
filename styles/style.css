@@ -26,15 +26,15 @@
 }
 
 .decorated-zone::before {
-  top: 20px;
-  right: 20px;
+  top: 10px;
+  right: 10px;
   border-top: 1px solid var(--accent-color);
   border-right: 1px solid var(--accent-color);
 }
 
 .decorated-zone::after {
-  bottom: 20px;
-  left: 20px;
+  bottom: 10px;
+  left: 10px;
   border-bottom: 1px solid var(--accent-color);
   border-left: 1px solid var(--accent-color);
 }
@@ -43,7 +43,7 @@
   display: grid;
   min-height: 668px;
   height: 100vh;
-  padding: 20px;
+  padding: 10px;
   grid-template-rows: 1fr min-content 1fr;
 }
 
@@ -115,7 +115,7 @@
 
 .header__title {
   align-self: center;
-  margin-inline-start: -20px;
+  margin-inline-start: -10px;
   color: var(--heading-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: 700;
@@ -130,14 +130,14 @@
 }
 
 .header__description {
-  align-self: end;
+  align-self: center;
   justify-self: end;
   max-width: 491px;
   width: 100%;
 }
 
 .main {
-  padding: 40px 20px 0;
+  padding: 40px 10px 0;
 }
 
 .section {
@@ -212,7 +212,7 @@
   display: grid;
   min-height: 668px;
   height: 100vh;
-  padding: 20px;
+  padding: 10px;
   place-items: center;
 }
 
@@ -225,16 +225,40 @@
 }
 
 @media (min-width: 768px) {
+  .header,
+  .footer {
+    padding: 20px;
+  }
+
+  .decorated-zone::before {
+    top: 20px;
+    right: 20px;
+  }
+
+  .decorated-zone::after {
+    bottom: 20px;
+    left: 20px;
+  }
+
+  .header__title {
+    margin-inline-start: -20px;
+  }
+
+  .main {
+    padding: 60px 20px 0;
+  }
+
+  .section {
+    margin-block-end: 80px;
+  }
+
   .header__title,
   .footer__title {
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
-  .main {
-    padding-block-start: 60px;
-  }
-
   .section--why,
+  .section--reasons,
   .section--tips {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -242,11 +266,13 @@
   }
 
   .section--why .section__title,
+  .section--reasons .section__title,
   .section--tips .section__title {
     margin-block-end: 0;
   }
 
   .section--why .section__content,
+  .section--reasons .section__content,
   .section--tips .section__content {
     grid-column: 2;
   }
@@ -257,7 +283,6 @@
 
   .gallery {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: auto repeat(3, minmax(130px, 17vw));
     gap: 20px;
     padding-block-end: 60px;
   }
@@ -301,7 +326,4 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .gallery {
-    grid-template-rows: auto repeat(3, minmax(150px, 17vw));
-  }
 }
