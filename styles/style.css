@@ -258,6 +258,7 @@
   }
 
   .section--why,
+  .section--reasons,
   .section--tips {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -265,11 +266,13 @@
   }
 
   .section--why .section__title,
+  .section--reasons .section__title,
   .section--tips .section__title {
     margin-block-end: 0;
   }
 
   .section--why .section__content,
+  .section--reasons .section__content,
   .section--tips .section__content {
     grid-column: 2;
   }
